@@ -1,0 +1,12 @@
+Welcome to the bigdata-final-project wiki!
+
+We will discuss how to decide the levels of someone's psychopathy here.  Just follow the link to each category to see the descriptions.
+
+* Narcissism
+* Neuroticism
+* Agreeableness
+* Extraversion
+* Openness to experience
+* Conscientiousness
+* Machiavellianism
+* Psychopathy
