@@ -9,4 +9,4 @@ We will discuss how to decide the levels of someone's psychopathy here.  Just fo
 * [[Openness to experience|Openness to experience]]
 * [[Conscientiousness|Conscientiousness]]
 * [[Machiavellianism|Machiavellianism]]
-* Psychopathy
+* [[Psychopathy|Psychopathy]]
