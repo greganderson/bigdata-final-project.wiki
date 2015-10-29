@@ -4,7 +4,7 @@ We will discuss how to decide the levels of someone's psychopathy here.  Just fo
 
 * [[Narcissism|Narcissism]]
 * [[Neuroticism|Neuroticism]]
-* Agreeableness
+* [[Agreeableness|Agreeableness]]
 * Extraversion
 * Openness to experience
 * Conscientiousness
