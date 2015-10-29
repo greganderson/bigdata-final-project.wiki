@@ -6,7 +6,7 @@ We will discuss how to decide the levels of someone's psychopathy here.  Just fo
 * [[Neuroticism|Neuroticism]]
 * [[Agreeableness|Agreeableness]]
 * [[Extraversion|Extraversion]]
-* Openness to experience
+* [[Openness to experience|Openness to experience]]
 * Conscientiousness
 * Machiavellianism
 * Psychopathy
